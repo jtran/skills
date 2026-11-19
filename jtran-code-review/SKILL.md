@@ -16,6 +16,8 @@ Report evidence-backed correctness problems and developer gotchas: identify the 
 
 Documenting a surprising intentional constraint may be sufficient to address a gotcha. Follow the `code-comments` skill, when available, when evaluating or proposing comments.
 
+Don't bother running tests or lints. Assume these have all already passed in CI.
+
 ## Establish provenance
 
 Compare each finding's behavior in the head, merge base, and `main`:
